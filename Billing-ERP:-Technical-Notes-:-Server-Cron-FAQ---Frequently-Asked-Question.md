@@ -10,3 +10,5 @@ A: Waktu proses update history stok bervariasi mulai dari 30 menit sampai 3 jam,
 **Q: Kalau saya adjust stock sebelum jam 22.30 WIB apakah akan terupdate histori stoknya?**
 
 A: Ya, tapi setelah 2 hari
+
+
