@@ -1,10 +1,22 @@
 # Button and Anchor Button
 All button can be expressed by `<a>` tag or `<button>` tag with its corresponding class depends on the requirements. But the `disabled property` only activated while using `<button>` tag.
 
-## Icon
+## Button Position
+Button position must be in the proper position so the user doesn't confused about the button position.
+
+### Back button
+Back button position have to on the left edge on second level top bar. And the back button should have icon `fa fa-chevron-left` with class `btn-default` or default button grey color.
+
+### Filter button
+Filter button position have to on the right edge after filter criteria(s) if exist. And the filter button should have icon `fa fa-filter icon-submit` class. And for button class should contain `btn-info` or info button blue color.
+
+### Download button
+Filter button position have to on the just left before filter button. And the download button should have icon `fa fa-download icon-submit` class. And for button class should contain `btn-warning` or warning button yellow color.
+
+# Icon
 All icons are using Font Awesome version 4.7.1. Please make sure the icon position on each button are correct.
 
-### Icon Before Text inside Button
+## Icon Before Text inside Button
 All icon should be left side from button text, or just before text on button.
 Example:
 ```html
@@ -14,7 +26,7 @@ Example:
 </a>
 ```
 
-### Icon After Text Inside Button
+## Icon After Text Inside Button
 The icon with right position only occured for sub module:
 
 1. On `Baru` sub module the submit button should texted `Simpan` and folowing by `fa fa-save` icon class.
