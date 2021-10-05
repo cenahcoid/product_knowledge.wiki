@@ -16,7 +16,7 @@ Filter button position have to on the just left before filter button. And the do
 # Icon
 All icons are using Font Awesome version 4.7.1. Please make sure the icon position on each button are correct.
 
-## Icon Before Text inside Button
+## Icon Before Text inside A Button
 All icon should be left side from button text, or just before text on button.
 Example:
 ```html
