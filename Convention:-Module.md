@@ -20,3 +20,4 @@ Each Module consist of sub module such as:
 3. `Edit` sub module contain page with form for editing data. Example of url following with ID `perusahaan/masterdata/edit/12`.
 4. `Detail` sub module contain page with detailed information for single data. Example of URL following with ID `perusahaan/masterdata/detail/12`.
 
+Back to [Convention](https://github.com/cenahcoid/product_knowledge/wiki/Convention)
