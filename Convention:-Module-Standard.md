@@ -15,8 +15,8 @@ So the example for the module name should be `Perusahaan Master Data` and for th
 
 Each Module consist of sub module such as:
 
-1. `Home` or `index` page for listing data. Example of url `perusahaan/masterdata`.
-2. `Baru` page contains form for creating new data. Example of url is `perusahaan/masterdata/baru`.
-3. `Edit` page contains form for editing data. Example of url following with ID `perusahaan/masterdata/edit/12`.
-4. `Detail` page for detailed view of single data. Example of URL following with ID `perusahaan/masterdata/detail/12`.
+1. `Home` or `index` sub module contain page for listing data. Example of url `perusahaan/masterdata`.
+2. `Baru` sub module contain page with form for creating new data. Example of url is `perusahaan/masterdata/baru`.
+3. `Edit` sub module contain page with form for editing data. Example of url following with ID `perusahaan/masterdata/edit/12`.
+4. `Detail` sub module contain page with detailed information for single data. Example of URL following with ID `perusahaan/masterdata/detail/12`.
 
