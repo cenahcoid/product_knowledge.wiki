@@ -38,8 +38,9 @@ Step to reproduce:
 - [ ] 12. click on delete should deleted the corresponding data
 - [ ] 13. click on edit should redirect to edit page
 - [ ] 14. On edit page click `Simpan Perubahan` should save the changes and redirected to home module
-```
 Please checked it, if you already done the task and raise a comment if got an error by mentioning the PR creator.
+
+```
 
 ## Workflow number 3
 All commits are on each developer repositories. So, the developer(s) should be **fork** the repositories with only **private access** allowed. Merging to master branch on main repository using `Pull Request` method. But, only one commit message that allowed before merging to master. So developer have to `squash` or `cherry pick` the commits into a single commit. The commit message are related to single issue that requested by reporter.
