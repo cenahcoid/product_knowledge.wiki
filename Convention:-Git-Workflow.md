@@ -19,6 +19,27 @@ All commits are on **each development branch** but on same repositories. The com
 
 The minimum requirement(s) of this PR testing is make sure the codes is no error while running on local environment.
 
+### Example PR Test Message
+Here is the example for PR Test Message:
+
+```
+Step to reproduce:
+- [ ] 1. git pull github FEAT/8
+- [ ] 2. git checkout FEAT/8
+- [ ] 3. login to admin
+- [ ] 4. open menu ERP Master / Perusahaan
+- [ ] 5. Click Tombol `Baru`
+- [ ] 6. Fill the form
+- [ ] 7. click `Simpan` button
+- [ ] 8. New data should be added, and page should back to home
+- [ ] 9. Click on each column should be sorted
+- [ ] 10. Click on row data, should popup menu option
+- [ ] 11. click on detail should redirect to detail page
+- [ ] 12. click on delete should deleted the corresponding data
+- [ ] 13. click on edit should redirect to edit page
+- [ ] 14. On edit page click `Simpan Perubahan` should save the changes and redirected to home module
+```
+
 ## Workflow number 3
 All commits are on each developer repositories. So, the developer(s) should be **fork** the repositories with only **private access** allowed. Merging to master branch on main repository using `Pull Request` method. But, only one commit message that allowed before merging to master. So developer have to `squash` or `cherry pick` the commits into a single commit. The commit message are related to single issue that requested by reporter.
 
