@@ -5,7 +5,7 @@ Daily Report is contain about previous work, current task and the occurred issue
 3. Solving by making a call or meet
 
 ## Example
-There is example of daily report summary.
+There is example of daily report summary. The daily report summary should be shorted by descending date.
 
 ```
 
