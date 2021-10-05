@@ -15,9 +15,5 @@ Cipta Esensi Merenah ([cenah.co.id](https://www.cenah.co.id)) is a software hous
   - Techincal Notes
   - FAQ
 - [Convention](https://github.com/cenahcoid/product_knowledge/wiki/Convention)
-  - [Database](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Database)
-  - [Module](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Module)
-  - [UI](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI)
-    - [Button and Icon](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI:-Button-and-Icon)
 
 
