@@ -7,7 +7,7 @@
 - HRIS - Recruitment
   - Techincal Notes
   - FAQ
-- Convention
-  - Module
-  - UI
-    - Button and Icon
+- [Convention](https://github.com/cenahcoid/product_knowledge/wiki/Convention)
+  - [Module](https://github.com/cenahcoid/product_knowledge/wiki/Convention)
+  - [UI](https://github.com/cenahcoid/product_knowledge/wiki/Convention)
+    - [Button and Icon](https://github.com/cenahcoid/product_knowledge/wiki/Convention)
