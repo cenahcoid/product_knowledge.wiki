@@ -1,0 +1,23 @@
+# Git Workflow
+There is several git workflow used by Cipta Esensi Merenah on each projects. 
+
+## Workflow number 1
+All commits are on `master` or `main` with the same repository branch with corresponding commit message. This repositore codes should be not out from the repository. The commit message that allowed on this workflow are:
+- `FEAT: ...message...` for creating new feature.
+- `DROP: ...message...` for deleting or removing feature.
+- `BCKP: ...message...` for backuping new data, such as SQL file(s) or configuration file(s).
+- `ENHC: ...message...` for enhancement to feature that currently working on.
+- `FIX: ...message...` for fixing bug, this commit message usually following by issue ID. Example `FIX: #3` where #3 is issue ID.
+- `DOCS: ...message...` for updating the documentation such as `readme.md` etc.
+- `UPGD: ...message...` for upgrading core framework or library that needed to upgrade.
+- `UPDT: ...message...` for adding or updating configuration file(s).
+
+## Workflow number 2
+All commits are on **each development branch** but on same repositories. The commit message rules are same as _Workflow number 1_. On this workflow each developer(s) should create `Pull Request` (PR) for merging process into `master` or `main` branch. After each completion of development, developer have to fill step by step guide for reproducing the codes that want to be merge. And then after that, Code reviewer(s) or Tester(s) should pulling out the repository to their local environment development and do the test that given by on PR. PR should be merged after testing process are completed.
+
+The minimum requirement(s) of this PR testing is make sure the codes are no error while running on local environment.
+
+## Workflow number 3
+All commits are on each developer repositories. So, the developer(s) should be **fork** the repositories with only **private access** allowed. Merging to master branch on main repository using `Pull Request` method. But, only one commit message that allowed before merging to master. So developer have to `squash` or `cherry pick` the commits into a single commit. The commit message are related to single issue that requested by reporter.
+
+Back to [Convention](https://github.com/cenahcoid/product_knowledge/wiki/Convention).
