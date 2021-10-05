@@ -26,8 +26,8 @@ Example:
 </a>
 ```
 
-## Icon After Text Inside Button
-The icon with right position only occured for sub module:
+## Icon After Text Inside A Button
+The icon with right position only occurred for sub module:
 
 1. On `Baru` sub module the submit button should texted `Simpan` and folowing by `fa fa-save` icon class.
 
