@@ -1,7 +1,9 @@
-This page contain about convention index for Cipta Esensi Merenah project(s).
+Cipta Esensi Merenah (cenah.co.id) has own convention for its products or services that become work standard. On this page you can find out about the conventions or standards index that you can learn more.
 
 - [Git Workflow](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Git-Workflow)
 - [Database](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Database)
 - [Module](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Module)
 - [UI](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI)
   - [Button and Icon](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI:-Button-and-Icon)
+
+Back to [Product Knowledge](https://github.com/cenahcoid/product_knowledge/wiki)
