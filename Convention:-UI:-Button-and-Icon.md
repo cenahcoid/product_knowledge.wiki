@@ -16,5 +16,19 @@ Example:
 
 ### Icon After Text Inside Button
 The icon with right position only occured for sub module:
+
 1. On `Baru` sub module the submit button should texted `Simpan` and folowing by `fa fa-save` icon class.
+
+Example:
+```html
+<button type="submit" class="btn btn-primary icon-submit">
+  Simpan <i class="fa fa-save icon-submit"></i>
+</button>
+```
+
 2. On `Edit` sub module the submit button should texted `Simpan Perubahan` and folowing by `fa fa-save` icon class.
+```html
+<button type="submit" class="btn btn-primary icon-submit">
+  Simpan <i class="fa fa-save icon-submit"></i>
+</button>
+```
