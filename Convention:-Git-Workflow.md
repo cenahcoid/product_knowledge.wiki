@@ -19,6 +19,12 @@ All commits are on **each development branch** but on same repositories. The com
 
 The minimum requirement(s) of this PR testing is make sure the codes is no error while running on local environment.
 
+## Branching Guide
+Please read carefully the issue that you want to solved or assigned to you, then identify the ID. After that, you can create branch in your local repositories with name: `ISSUE-ID` (e.g) ISSUE-9. If on the issue has the subtask, you have to add the number of subtask as well. Here is the format `ISSUE-ID-SUBTASKNUMBER` (e.g) ISSUE-9-1.
+
+## Pull Request (PR) Guide
+After create branch, you can merge to main or master branch by using pull request feature and named it exactly same with **branch name**.
+
 ### Example PR Test Message
 Here is the example for PR Test Message:
 
