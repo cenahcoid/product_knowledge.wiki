@@ -1,4 +1,13 @@
 ---
+# Today Resume 10 October 2021
+
+| Item | Value | Description |
+| --- | --- | --- |
+| Issues   | 1 | - |
+| Blocker | 0 | - |
+| Solved | 1 | Media Management|
+
+---
 # Today Resume 08 October 2021
 
 | Item | Value | Description |
@@ -14,7 +23,7 @@
 | --- | --- | --- |
 | Issues   | 1 | - |
 | Blocker | 0 | - |
-| Solved | 1 | Landing page |
+| Solved | 1 | R-Landing page |
 
 ---
 # Today Resume 05 October 2021
