@@ -30,8 +30,8 @@ Here is the example for PR Test Message:
 
 ```
 Step to reproduce:
-- [ ] 1. git pull github FEAT/8
-- [ ] 2. git checkout FEAT/8
+- [ ] 1. git fetch origin [NAMA_BRANCH]/[NAMA_BRANCH]
+- [ ] 2. git checkout [NAMA_BRANCH]
 - [ ] 3. login to admin
 - [ ] 4. open menu ERP Master / Perusahaan
 - [ ] 5. Click Tombol `Baru`
