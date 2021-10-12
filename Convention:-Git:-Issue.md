@@ -14,3 +14,5 @@ Here is the list of badge that usually used in a ticket. You can copy paste the 
 2. Request for testing or not tested yet ![Request for testing](https://img.shields.io/badge/Test%3A%20-not%20yet-ededed) `![Request for testing](https://img.shields.io/badge/Test%3A%20-not%20yet-ededed)`
 3. On Development Process ![On process by DevName](https://img.shields.io/badge/Dev%3A%20DevName-on%20process-blue) `![On process by DevName](https://img.shields.io/badge/Dev%3A%20DevName-on%20process-blue)`
 4. Development Percentage ![Development Percentage](https://img.shields.io/badge/Dev%20Progress-67%25-%23ac9731) `![Development Percentage](https://img.shields.io/badge/Dev%20Progress-67%25-%23ac9731)`
+
+#### List of label
