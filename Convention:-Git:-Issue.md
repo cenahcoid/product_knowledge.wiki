@@ -8,7 +8,7 @@ Cenah.co.id manage the tasks, tickets, issues, bugs, etc on issue feature. Also 
 Every issue has badge or label that related for quick searching, marking or tagging the issue.
 
 #### List of badge
-Her is the list of badge that usually used in a ticket. You can copy paste the markdown snippet just next after badge preview. You can create your own badge by visiting [shields.io](https://shields.io).
+Here is the list of badge that usually used in a ticket. You can copy paste the markdown snippet just next after badge preview. You can create your own badge by visiting [shields.io](https://shields.io).
 
 1. Done by DevName. ![Done by DevName](https://img.shields.io/badge/Dev%3A%20DevName-done-green) `![Done by DevName](https://img.shields.io/badge/Dev%3A%20DevName-done-green)`
 2. Request for testing or not tested yet ![Request for testing](https://img.shields.io/badge/Test%3A%20-not%20yet-ededed) `![Request for testing](https://img.shields.io/badge/Test%3A%20-not%20yet-ededed)`
