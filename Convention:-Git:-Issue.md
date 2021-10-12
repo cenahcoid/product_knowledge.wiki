@@ -5,7 +5,7 @@ Cenah.co.id using term "issue" is used for task, ticket, bug, or feedback that o
 Cenah.co.id manage the tasks, tickets, issues, bugs, etc on issue feature. Also from this feature will create timeline also a whole task of a project in a repository.
 
 ### Badge(s) or Label(s)
-Every issue has badge or label that related to for quick searching, marking or tagging the issue.
+Every issue has badge or label that related for quick searching, marking or tagging the issue.
 
 #### List of badge
 Her is the list of badge that usually used in a ticket. You can copy paste the markdown snippet just next after badge preview. You can create your own badge by visiting [shields.io](https://shields.io).
