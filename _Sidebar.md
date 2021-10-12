@@ -5,6 +5,7 @@
   - Technical Notes
   - FAQ
 - HRIS - Recruitment
+  - [Daily Report](https://github.com/cenahcoid/product_knowledge/wiki/HRIS-:-Recruitment-System-:-Daily-Report)
   - Techincal Notes
   - FAQ
 - [Convention](https://github.com/cenahcoid/product_knowledge/wiki/Convention)
