@@ -1,2 +1,2 @@
 ---
-Cenah.co.id Product Knowledge Base. Copyright 2021. Last update 17 Sep 2021.
+Cenah.co.id Product Knowledge Base Ⓒ 2021. Last update 12 Oct 2021.
