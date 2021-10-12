@@ -1,4 +1,22 @@
 ---
+# Today Resume 12 October 2021
+
+| Item | Value | Description |
+| --- | --- | --- |
+| Issues   | 2 | - |
+| Blocker | 0 | - |
+| Solved | 2 | need more time|
+
+---
+# Today Resume 11 October 2021
+
+| Item | Value | Description |
+| --- | --- | --- |
+| Issues   | 2 | - |
+| Blocker | 0 | - |
+| Solved | 2 | need more time|
+
+---
 # Today Resume 10 October 2021
 
 | Item | Value | Description |
