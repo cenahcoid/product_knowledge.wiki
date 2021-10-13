@@ -8,6 +8,8 @@ Cipta Esensi Merenah ([cenah.co.id](https://www.cenah.co.id)) is a software hous
 - Billing ERP
   - Technical Notes
   - FAQ
+- [FATLIES](https://github.com/cenahcoid/product_knowledge/wiki/FATLIES)
+  - [Technical Notes](https://github.com/cenahcoid/product_knowledge/wiki/FATLIES:-Technical-Notes)
 - HRIS
   - Technical Notes
   - FAQ
