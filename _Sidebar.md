@@ -1,6 +1,8 @@
 - Billing ERP
   - Technical Notes
   - FAQ
+- FAT LIES
+  - [Technical Notes](https://github.com/cenahcoid/product_knowledge/wiki/FATLIES:-Technical-Notes)
 - HRIS
   - Technical Notes
   - FAQ
