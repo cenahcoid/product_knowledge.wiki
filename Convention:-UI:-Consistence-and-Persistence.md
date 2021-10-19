@@ -15,3 +15,16 @@ On layout there are many colours scheme that used for building UI. But, don't be
 6. Danger
 
 Important things that you have wisely use corresponding colours for UI development so it doesnt break or similiar to each UI colour item.
+
+### Alternatives or Additional Colours Item
+If colours item need to extended, we can use `-alt` suffix for each corresponding item. Examples: 
+
+1. Primary-alt
+2. Secondary-alt
+3. Default-alt
+4. Success-alt
+5. Warning-alt
+6. Danger-alt
+
+
+
