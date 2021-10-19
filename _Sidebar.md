@@ -18,4 +18,4 @@
   - [Module](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Module)
   - [UI](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI)
     - [Button and Icon](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI:-Button-and-Icon)
-    - [Consistence and Persistence](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI:-Consistence-and-Persistent)
+    - [Consistence and Persistent](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI:-Consistence-and-Persistent)
