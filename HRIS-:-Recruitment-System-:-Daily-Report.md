@@ -1,5 +1,65 @@
+# Daily Resume 19 October 2021
+
+| Item | Value | Description |
+| --- | --- | --- |
+| Issues   | 1 | - |
+| Blocker | 0 | - |
+| Solved | 1 | takes more time |
+
+# Daily Resume 18 October 2021
+
+| Item | Value | Description |
+| --- | --- | --- |
+| Issues   | 1 | - |
+| Blocker | 0 | - |
+| Solved | 1 | takes more time |
+
+# Daily Resume 17 October 2021
+
+| Item | Value | Description |
+| --- | --- | --- |
+| Issues   | 1 | - |
+| Blocker | 0 | - |
+| Solved | 1 | takes more time |
 ---
-# Today Resume 12 October 2021
+
+# Daily Resume 16 October 2021
+
+| Item | Value | Description |
+| --- | --- | --- |
+| Issues   | 1 | - |
+| Blocker | 0 | - |
+| Solved | 1 | takes more time |
+---
+
+# Daily Resume 15 October 2021
+
+| Item | Value | Description |
+| --- | --- | --- |
+| Issues   | 1 | - |
+| Blocker | 0 | - |
+| Solved | 1 | takes more time |
+---
+
+# Daily Resume 14 October 2021
+
+| Item | Value | Description |
+| --- | --- | --- |
+| Issues   | 1 | - |
+| Blocker | 0 | - |
+| Solved | 1 | takes more time |
+---
+
+# Daily Resume 13 October 2021
+
+| Item | Value | Description |
+| --- | --- | --- |
+| Issues   | 1 | - |
+| Blocker | 0 | - |
+| Solved | 1 | takes more time |
+---
+
+# Daily Resume 12 October 2021
 
 | Item | Value | Description |
 | --- | --- | --- |
@@ -8,7 +68,7 @@
 | Solved | 2 | need more time|
 
 ---
-# Today Resume 11 October 2021
+# Daily Resume 11 October 2021
 
 | Item | Value | Description |
 | --- | --- | --- |
@@ -17,7 +77,7 @@
 | Solved | 2 | need more time|
 
 ---
-# Today Resume 10 October 2021
+# Daily Resume 10 October 2021
 
 | Item | Value | Description |
 | --- | --- | --- |
@@ -26,7 +86,7 @@
 | Solved | 1 | Media Management|
 
 ---
-# Today Resume 08 October 2021
+# Daily Resume 08 October 2021
 
 | Item | Value | Description |
 | --- | --- | --- |
@@ -35,7 +95,7 @@
 | Solved | 1 | Thumbnail|
 
 ---
-# Today Resume 07 October 2021
+# Daily Resume 07 October 2021
 
 | Item | Value | Description |
 | --- | --- | --- |
@@ -44,7 +104,7 @@
 | Solved | 1 | R-Landing page |
 
 ---
-# Today Resume 05 October 2021
+# Daily Resume 05 October 2021
 
 | Item | Value | Description |
 | --- | --- | --- |
@@ -54,7 +114,7 @@
 
 ---
 
-# Today Resume 04 October 2021
+# Daily Resume 04 October 2021
 
 | Item | Value | Description |
 | --- | --- | --- |
