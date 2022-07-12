@@ -5,6 +5,5 @@ Cipta Esensi Merenah (cenah.co.id) has own convention for its products or servic
 - [Document Guidance](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Document-Guidance)
 - [Module](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Module)
 - [UI](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI)
-  - [Button and Icon](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI:-Button-and-Icon)
 
 Back to [Product Knowledge](https://github.com/cenahcoid/product_knowledge/wiki)
