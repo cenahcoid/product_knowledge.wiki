@@ -37,6 +37,8 @@ Example:
   Simpan <i class="fa fa-save icon-submit"></i>
 </button>
 ```
+![Simpan Button Example](https://user-images.githubusercontent.com/90173920/178498065-faa93f8c-bc4e-4ac7-8bc4-bba02edb1073.png)
+
 
 2. `Edit` sub module the submit button should texted `Simpan Perubahan` and folowing by `fa fa-save` icon class.
 ```html
