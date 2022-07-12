@@ -9,8 +9,6 @@ Back button position have to on the left edge on second level top bar. And the b
 
 ![Back Button](https://user-images.githubusercontent.com/90173920/178499140-adb2b551-08fb-4069-a9ae-99ae6973f15b.png)
 
-
-
 ### Filter button
 Filter button position have to on the right edge after filter criteria(s) if exist. And the filter button should have icon `fa fa-filter icon-submit` class. And for button class should contain `btn-info` or info button blue color.
 
@@ -25,6 +23,7 @@ All icons are using Font Awesome version 4.7.1. Please make sure the icon positi
 
 ## Icon Before Text inside A Button
 All icon should be left side from button text, or just before text on button.
+
 Example:
 ```html
 <a  href="<?=base_url()?>" class="btn>
@@ -32,6 +31,10 @@ Example:
   Kembali
 </a>
 ```
+
+![Default button with icon example 1](https://user-images.githubusercontent.com/90173920/178500654-64118227-3cc3-4e49-abdb-4d450d5caf7a.png)
+![Default button with icon example 2](https://user-images.githubusercontent.com/90173920/178500679-ddaddbdb-41be-4475-a497-5ec364f041af.png)
+
 
 ## Icon After Text Inside A Button
 The icon with right position only occurred on this sub module:
