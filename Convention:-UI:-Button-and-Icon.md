@@ -10,8 +10,12 @@ Back button position have to on the left edge on second level top bar. And the b
 ![Back Button](https://user-images.githubusercontent.com/90173920/178499140-adb2b551-08fb-4069-a9ae-99ae6973f15b.png)
 
 
+
 ### Filter button
 Filter button position have to on the right edge after filter criteria(s) if exist. And the filter button should have icon `fa fa-filter icon-submit` class. And for button class should contain `btn-info` or info button blue color.
+
+![Filter Button Icon Only](https://user-images.githubusercontent.com/90173920/178499693-d2bab88c-dcbd-4751-ba49-b813e328c58d.png)
+![Filter Button](https://user-images.githubusercontent.com/90173920/178499933-ed19e0d4-fb7f-4378-8118-c288945fe95e.png)
 
 ### Download button
 Filter button position have to on the just left before filter button. And the download button should have icon `fa fa-download icon-submit` class. And for button class should contain `btn-warning` or warning button yellow color.
