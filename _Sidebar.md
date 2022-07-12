@@ -19,4 +19,4 @@
   - [UI](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI)
     - [Button and Icon](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI:-Button-and-Icon)
     - [Consistence and Persistent](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI:-Consistence-and-Persistent)
-    - [lorem lipsum](https://github.com/cenahcoid/product_knowledge/wiki/lorem-lipsun)
+    - [dea](https://github.com/cenahcoid/product_knowledge/wiki/lorem-lipsun)
