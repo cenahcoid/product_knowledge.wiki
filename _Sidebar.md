@@ -14,6 +14,7 @@
   - [Daily Report](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Daily-Report)
   - [Database](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Database)
     - [Table](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Database:-Table)
+  - [Document Guidance](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Document-Guidance)
   - [Git](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Git)
   - [Module](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Module)
   - [UI](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI)
