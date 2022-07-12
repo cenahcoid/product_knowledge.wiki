@@ -1,6 +1,6 @@
 # Coding Guide
 
-On Cenah we have define our document codes for uniforming file name also the code itself.
+At Cenah we have define our document codes for uniforming file name also the code itself.
 
 
  > **XXXX.YY.ZZZZNNNN**
