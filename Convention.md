@@ -1,6 +1,6 @@
 Cipta Esensi Merenah (cenah.co.id) has own convention for its products or services which became the company's work standard. On this page you can find out about the conventions index that you can learn more.
 
-- [Git Workflow](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Git-Workflow)
+- [Git Workflow](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Git:-Workflow)
 - [Database](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Database)
 - [Module](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Module)
 - [UI](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI)
