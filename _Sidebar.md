@@ -16,6 +16,7 @@
     - [Table](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Database:-Table)
   - [Document Guidance](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Document-Guidance)
   - [Git](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Git)
+  - [IDE](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-IDE)
   - [Module](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-Module)
   - [UI](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI)
     - [Button and Icon](https://github.com/cenahcoid/product_knowledge/wiki/Convention:-UI:-Button-and-Icon)
