@@ -1,5 +1,11 @@
 # Git Workflow
-There are several git workflow used by Cipta Esensi Merenah on each projects. 
+There are several git workflow used by Cipta Esensi Merenah on each projects.
+
+##  Developer Workflow Outline
+
+At Cenah, all developer should be follow this flow for doing their work.
+![cenah-coding-workflow](https://user-images.githubusercontent.com/90173920/183684620-ec3a732b-1b7f-4bc5-8fc3-24b6de6d8269.png)
+
 
 ## Workflow number 1
 All commits are on `master` or `main` branch on the same repository with corresponding commit message. This repository codes should not out from the current repository (e.g: Like using fork). The commit message that allowed on this workflow are:
