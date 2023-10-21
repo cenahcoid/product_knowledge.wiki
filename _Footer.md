@@ -1,2 +1,2 @@
 ---
-Cenah.co.id Product Knowledge Base Ⓒ 2021. Last update 12 Oct 2021.
+Cenah.co.id Product Knowledge Base Ⓒ 2021-2023. Last update 21 Oct 2023.
